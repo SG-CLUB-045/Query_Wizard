@@ -72,11 +72,6 @@ Query_Wizard_3.0/
 
 1. **Clone the Repository**
 
-   ```bash
-   git clone https://github.com/Rishivarshney100/Query_Wizard_3.0.git
-   cd Query_Wizard_3.0
-   ```
-
 2. **Create a Virtual Environment (Optional but Recommended)**
 
    ```bash
@@ -139,18 +134,6 @@ Query_Wizard_3.0/
 ![Screenshot 2025-05-12 160648](https://github.com/user-attachments/assets/fd148490-1af0-4662-8d73-6ce7cd162102)
 ![Screenshot 2025-05-12 160736](https://github.com/user-attachments/assets/599b42bd-b208-4428-989c-7f8a3a60653c)
 ![Screenshot 2025-05-12 160907](https://github.com/user-attachments/assets/8bee0649-8c22-4477-a478-f6e49439b221)
-
----
-
-## 👤 Authors
-
-- **Rishi Varshney**  
-  [LinkedIn](https://www.linkedin.com/in/rishi-varshney100/) | [LeetCode](https://leetcode.com/u/Rishi_varshney/)  
-  Email: rishi.varshney100@gmail.com
-
-- **Tushar Ranjan**  
-  [LinkedIn](https://www.linkedin.com/in/tushar-ranjan-4186a8179/) | [LeetCode](https://leetcode.com/u/tushar_ranjan/)  
-  Email: tusharranjan151@gmail.com
 
 ---
 
